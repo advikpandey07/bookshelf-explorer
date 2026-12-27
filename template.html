@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookshelf</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">&#128218; Bookshelf</a>
+    <form action="/" method="get">
+      <input type="search" name="subject" value="$subject" placeholder="Search a subject or genre" aria-label="Subject or genre" required>
+      <select name="store" aria-label="Store">$stores</select>
+      <select name="sort" aria-label="Sort by">$sorts</select>
+      <button type="submit">Search</button>
+    </form>
+  </header>
+  <main>$content</main>
+  <footer>Book data from <a href="https://openlibrary.org">Open Library</a></footer>
+</body>
+</html>
